@@ -1,0 +1,137 @@
+* {
+    margin: 0 auto;
+}
+
+body {
+    background-color: rgb(37, 37, 37);
+}
+
+main {
+    width: 1200px;
+    height: 850px;
+}
+
+#guile {
+    width: 350px; /* era 400px de largura, com padding 10 + 10 = 20, subtrai e fica 380px */
+    height: 1100px; /* com margin, 10 + 10 = 20, subtrai os 20 de 380px, ficando com 360px */
+    background-color: rgb(64, 255, 57);
+    float: left;
+    padding: 10px;
+    margin: 10px;
+    border: 5px inset rgb(34, 136, 31);
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgb(64, 255, 57);
+}
+
+#guile img {
+    border: 5px solid;
+    border-radius: 10px;
+    align-items: center;
+    width: 97%;
+    height: 20%;
+}
+
+#chun_li {
+    width: 350px;
+    height: 1100px;
+    background-color: rgb(22, 181, 255);
+    float: left;
+    padding: 10px;
+    margin: 10px;
+    border: 5px inset rgb(11, 95, 134);
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgb(22, 181, 255);
+}
+
+#chun_li img {
+    border: 5px solid;
+    border-radius: 10px;
+    align-items: center;
+    width: 97%;
+    height: 20%;
+}
+
+#zangief {
+    width: 350px;
+    height: 1100px;
+    background-color: rgb(255, 57, 57);
+    float: right;
+    padding: 10px;
+    margin: 10px;
+    border: 5px inset rgb(141, 32, 32);
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgb(255, 57, 57);
+}
+
+#zangief img {
+    border: 5px solid;
+    border-radius: 10px;
+    align-items: center;
+    width: 97%;
+    height: 20%;
+}
+
+h1 {
+    font-size: 45px;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+h2 {
+    font-size: 30px;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+p {
+    font-size: 20px;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+ul li {
+    font-size: 18px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    line-height: 30px;
+    text-decoration: none;
+}
+
+.btn {
+    width: 200px;
+    height: 30px;
+    background-color: rgb(57, 57, 255);
+    text-align: center;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: transparent;
+    transition: 0.1s;
+    width: 210px;
+    height: 31px;
+}
+
+/* responsividade */
+@media only screen and (max-width: 768px) {
+    main{width: 100%;}
+    img{width: 100%;}
+    #guile, #chun_li, #zangief{ width: 100%; height: auto; float: left;}
+    .btn{ margin-bottom: 20px;}
+    p{width: 100%;}
+    ul li{width: 100%;}
+}
